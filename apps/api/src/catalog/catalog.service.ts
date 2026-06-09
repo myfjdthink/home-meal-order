@@ -7,7 +7,7 @@ export class CatalogService {
     return {
       store: {
         id: storeId,
-        name: '安心家厨',
+        name: '美华住家饭',
         status: 'open',
       },
       categories: sampleCategories,

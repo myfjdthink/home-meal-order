@@ -24,6 +24,7 @@ describe('merchant app', () => {
   it('shows merchant orders and can switch tabs', async () => {
     renderApp();
 
+    expect(await screen.findByText('美华住家饭')).toBeInTheDocument();
     expect(await screen.findByText('李女士')).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: /冰箱\/库存/ }));

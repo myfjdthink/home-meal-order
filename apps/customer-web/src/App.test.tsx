@@ -27,6 +27,6 @@ describe('customer app', () => {
     expect(screen.getByText('我的订单')).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: '我的' }));
-    expect(screen.getByText('安心家厨会员')).toBeInTheDocument();
+    expect(screen.getByText('美华住家饭会员')).toBeInTheDocument();
   });
 });

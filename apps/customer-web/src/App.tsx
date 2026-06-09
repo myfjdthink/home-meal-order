@@ -588,7 +588,7 @@ function ProfileScreen({ onBack }: { onBack: () => void }) {
       <HeaderBackButton onBack={onBack} />
       <SectionTitle>我的</SectionTitle>
       <article className="mt-4 rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)]">
-        <h1 className="text-xl font-medium text-[#1f2933]">安心家厨会员</h1>
+        <h1 className="text-xl font-medium text-[#1f2933]">美华住家饭会员</h1>
         <p className="mt-3 rounded-lg bg-[#f5f6f8] p-3 text-sm text-[#4b5563]">
           默认地址：{customerAddress}
         </p>
