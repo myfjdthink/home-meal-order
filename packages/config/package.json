@@ -1,0 +1,12 @@
+{
+  "name": "@home-meal-order/config",
+  "private": true,
+  "version": "0.1.0",
+  "files": ["tsconfig"],
+  "scripts": {
+    "lint": "echo \"config package has no lint targets\"",
+    "format": "prettier --write \"tsconfig/**/*.json\"",
+    "test": "echo \"config package has no tests\"",
+    "build": "echo \"config package has no build step\""
+  }
+}

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+*.tsbuildinfo
+apps/*/vite.config.d.ts
+apps/*/vite.config.js
+playwright-report/
+test-results/
