@@ -543,7 +543,7 @@ export function App() {
               <div>
                 <p className="flex items-center gap-2 text-xs font-medium text-[#41b248]">
                   <span className="h-4 w-1 rounded-full bg-[#66c56c]" />
-                  安心家厨
+                  美华住家饭
                 </p>
                 <h1 className="mt-2 text-2xl font-semibold text-[#1f2933]">
                   店主工作台
