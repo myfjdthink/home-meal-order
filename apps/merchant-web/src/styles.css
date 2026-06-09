@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 html {
-  background: #f8f0e3;
+  background: #eef0f3;
 }
 
 body {
@@ -18,7 +18,7 @@ body {
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-  background: #f8f0e3;
+  background: #eef0f3;
 }
 
 button {

@@ -158,11 +158,11 @@ function SectionHeader({
   return (
     <div className="mb-3 flex items-center justify-between gap-3">
       <div>
-        <p className="text-xs font-medium text-[#6f8f4d]">{detail}</p>
-        <h2 className="mt-1 text-xl font-semibold text-[#2f241b]">{title}</h2>
+        <p className="text-xs font-medium text-[#41b248]">{detail}</p>
+        <h2 className="mt-1 text-xl font-semibold text-[#1f2933]">{title}</h2>
       </div>
       {action ? (
-        <Button className="rounded-full bg-[#2f7a4f] px-4 text-white hover:bg-[#246540]">
+        <Button className="rounded-lg bg-[#66c56c] px-4 text-white hover:bg-[#55b75c]">
           <Plus size={16} />
           {action}
         </Button>
@@ -180,8 +180,8 @@ function StatusPill({
 }) {
   const styles =
     tone === 'green'
-      ? 'bg-[#e8f4df] text-[#416f3a]'
-      : 'bg-[#fff4e2] text-[#9a5b20]';
+      ? 'bg-[#e3f9e4] text-[#41b248]'
+      : 'bg-[#fff8eb] text-[#ff9800]';
 
   return (
     <span className={`rounded-full px-3 py-1 text-xs font-semibold ${styles}`}>
@@ -197,13 +197,13 @@ function OrdersPanel() {
       <div className="space-y-3">
         {sampleOrders.map((order) => (
           <article
-            className="rounded-[24px] bg-white p-4 shadow-[0_12px_30px_rgba(80,56,32,0.08)] ring-1 ring-[#eadfce]"
+            className="rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
             key={order.id}
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs text-[#9b826b]">{order.id}</p>
-                <h3 className="mt-1 font-semibold text-[#2f241b]">
+                <p className="text-xs text-[#98a0aa]">{order.id}</p>
+                <h3 className="mt-1 font-semibold text-[#1f2933]">
                   {order.customerName}
                 </h3>
               </div>
@@ -211,8 +211,8 @@ function OrdersPanel() {
                 {orderStatusLabels[order.status]}
               </StatusPill>
             </div>
-            <p className="mt-3 text-sm text-[#5f432d]">{order.itemSummary}</p>
-            <div className="mt-4 grid gap-2 rounded-2xl bg-[#fffaf2] p-3 text-sm text-[#806b5b]">
+            <p className="mt-3 text-sm text-[#4b5563]">{order.itemSummary}</p>
+            <div className="mt-4 grid gap-2 rounded-lg bg-[#f5f6f8] p-3 text-sm text-[#4b5563]">
               <p>{order.address}</p>
               <p>
                 {order.deliveryDate} /{' '}
@@ -220,10 +220,10 @@ function OrdersPanel() {
               </p>
             </div>
             <div className="mt-4 flex items-center justify-between">
-              <strong className="text-lg text-[#c65b2e]">
+              <strong className="text-lg text-[#ff9800]">
                 {formatMoney(order.totalCents)}
               </strong>
-              <Button className="rounded-full bg-[#2f7a4f] px-4 text-white hover:bg-[#246540]">
+              <Button className="rounded-lg bg-[#66c56c] px-4 text-white hover:bg-[#55b75c]">
                 处理
               </Button>
             </div>
@@ -241,17 +241,17 @@ function MenuPanel() {
       <div className="space-y-3">
         {sampleDishes.map((dish) => (
           <article
-            className="rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+            className="rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
             key={dish.id}
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <h3 className="font-semibold text-[#2f241b]">{dish.name}</h3>
-                <p className="mt-1 text-sm leading-5 text-[#806b5b]">
+                <h3 className="font-semibold text-[#1f2933]">{dish.name}</h3>
+                <p className="mt-1 text-sm leading-5 text-[#4b5563]">
                   {dish.description}
                 </p>
               </div>
-              <strong className="text-[#c65b2e]">
+              <strong className="text-[#ff9800]">
                 {formatMoney(dish.priceCents)}
               </strong>
             </div>
@@ -259,7 +259,7 @@ function MenuPanel() {
               <div className="flex flex-wrap gap-2">
                 {dish.tags.map((tag) => (
                   <span
-                    className="rounded-full bg-[#fff4e2] px-2.5 py-1 text-xs text-[#9a5b20]"
+                    className="rounded-full bg-[#fff8eb] px-2.5 py-1 text-xs text-[#ff9800]"
                     key={tag}
                   >
                     {tag}
@@ -282,24 +282,24 @@ function SetsPanel() {
       <div className="space-y-3">
         {mealSets.map((set) => (
           <article
-            className="rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+            className="rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
             key={set.id}
           >
             <div className="flex items-start justify-between gap-4">
               <div>
-                <h3 className="font-semibold text-[#2f241b]">{set.name}</h3>
-                <p className="mt-2 text-sm leading-6 text-[#806b5b]">
+                <h3 className="font-semibold text-[#1f2933]">{set.name}</h3>
+                <p className="mt-2 text-sm leading-6 text-[#4b5563]">
                   {set.description}
                 </p>
               </div>
               <StatusPill tone="orange">{set.status}</StatusPill>
             </div>
-            <div className="mt-4 flex items-center justify-between border-t border-[#eadfce] pt-3">
-              <strong className="text-lg text-[#c65b2e]">
+            <div className="mt-4 flex items-center justify-between border-t border-[#edf0f3] pt-3">
+              <strong className="text-lg text-[#ff9800]">
                 {formatMoney(set.priceCents)}
               </strong>
               <button
-                className="flex items-center gap-1 text-sm font-semibold text-[#2f7a4f]"
+                className="flex items-center gap-1 text-sm font-semibold text-[#41b248]"
                 type="button"
               >
                 编辑
@@ -320,17 +320,17 @@ function BasketPanel() {
       <div className="space-y-3">
         {basketItems.map((item) => (
           <article
-            className="rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+            className="rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
             key={item.name}
           >
             <div className="flex items-start justify-between gap-3">
               <div>
-                <h3 className="font-semibold text-[#2f241b]">{item.name}</h3>
-                <p className="mt-1 text-sm text-[#806b5b]">{item.note}</p>
+                <h3 className="font-semibold text-[#1f2933]">{item.name}</h3>
+                <p className="mt-1 text-sm text-[#4b5563]">{item.note}</p>
               </div>
-              <strong className="text-[#2f7a4f]">{item.amount}</strong>
+              <strong className="text-[#41b248]">{item.amount}</strong>
             </div>
-            <p className="mt-3 rounded-2xl bg-[#fffaf2] px-3 py-2 text-xs text-[#9b826b]">
+            <p className="mt-3 rounded-lg bg-[#f5f6f8] px-3 py-2 text-xs text-[#7c858f]">
               采购渠道：{item.source}
             </p>
           </article>
@@ -347,20 +347,20 @@ function DeliveryPanel() {
       <div className="space-y-3">
         {sampleOrders.map((order, index) => (
           <article
-            className="grid grid-cols-[38px_1fr_auto] items-start gap-3 rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+            className="grid grid-cols-[38px_1fr_auto] items-start gap-3 rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
             key={order.id}
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-[#e8f4df] text-sm font-semibold text-[#416f3a]">
+            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#e3f9e4] text-sm font-semibold text-[#41b248]">
               {index + 1}
             </span>
             <div>
-              <h3 className="font-semibold text-[#2f241b]">
+              <h3 className="font-semibold text-[#1f2933]">
                 {order.customerName}
               </h3>
-              <p className="mt-1 text-sm leading-5 text-[#806b5b]">
+              <p className="mt-1 text-sm leading-5 text-[#4b5563]">
                 {order.address}
               </p>
-              <p className="mt-2 text-xs text-[#9b826b]">{order.itemSummary}</p>
+              <p className="mt-2 text-xs text-[#7c858f]">{order.itemSummary}</p>
             </div>
             <StatusPill tone={index === 0 ? 'orange' : 'green'}>
               {index === 0 ? '待出发' : '备餐中'}
@@ -381,13 +381,13 @@ function FridgePanel() {
           const isLow = item.quantity <= item.lowStockThreshold;
           return (
             <article
-              className="rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+              className="rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
               key={item.id}
             >
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <h3 className="font-semibold text-[#2f241b]">{item.name}</h3>
-                  <p className="mt-1 text-sm text-[#806b5b]">
+                  <h3 className="font-semibold text-[#1f2933]">{item.name}</h3>
+                  <p className="mt-1 text-sm text-[#4b5563]">
                     安全库存 {item.lowStockThreshold}
                     {item.unit}
                   </p>
@@ -399,19 +399,19 @@ function FridgePanel() {
                 )}
               </div>
               <div className="mt-4 flex items-end justify-between">
-                <strong className="text-3xl text-[#2f7a4f]">
+                <strong className="text-3xl text-[#41b248]">
                   {item.quantity}
-                  <span className="ml-1 text-sm font-medium text-[#806b5b]">
+                  <span className="ml-1 text-sm font-medium text-[#4b5563]">
                     {item.unit}
                   </span>
                 </strong>
                 {isLow ? (
-                  <span className="flex items-center gap-1 text-xs font-semibold text-[#9a5b20]">
+                  <span className="flex items-center gap-1 text-xs font-semibold text-[#ff9800]">
                     <AlertTriangle size={15} />
                     需采购
                   </span>
                 ) : (
-                  <span className="flex items-center gap-1 text-xs font-semibold text-[#416f3a]">
+                  <span className="flex items-center gap-1 text-xs font-semibold text-[#41b248]">
                     <CircleCheck size={15} />
                     已盘点
                   </span>
@@ -431,22 +431,22 @@ function BillingPanel() {
   return (
     <section>
       <SectionHeader detail="账单" title="今日收款" />
-      <article className="rounded-[28px] bg-[#2f7a4f] p-5 text-white shadow-[0_20px_42px_rgba(47,122,79,0.22)]">
-        <p className="text-sm text-[#d8efcc]">预计到账</p>
-        <strong className="mt-2 block text-3xl">
+      <article className="rounded-xl bg-white p-5 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]">
+        <p className="text-sm text-[#41b248]">预计到账</p>
+        <strong className="mt-2 block text-3xl text-[#1f2933]">
           {formatMoney(netRevenue)}
         </strong>
-        <p className="mt-2 text-sm text-[#eef8e8]">订单完成后自动汇总。</p>
+        <p className="mt-2 text-sm text-[#4b5563]">订单完成后自动汇总。</p>
       </article>
-      <div className="mt-3 space-y-2 rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]">
+      <div className="mt-3 space-y-2 rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]">
         {billingItems.map((item) => (
           <div
             className="flex items-center justify-between text-sm"
             key={item.label}
           >
-            <span className="text-[#806b5b]">{item.label}</span>
+            <span className="text-[#4b5563]">{item.label}</span>
             <strong
-              className={item.value > 0 ? 'text-[#2f241b]' : 'text-[#c65b2e]'}
+              className={item.value > 0 ? 'text-[#1f2933]' : 'text-[#ff9800]'}
             >
               {formatMoney(item.value)}
             </strong>
@@ -468,19 +468,19 @@ function CategoriesPanel() {
           ).length;
           return (
             <article
-              className="flex items-center justify-between rounded-[24px] bg-white p-4 ring-1 ring-[#eadfce]"
+              className="flex items-center justify-between rounded-xl bg-white p-4 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]"
               key={category.id}
             >
               <div>
-                <h3 className="font-semibold text-[#2f241b]">
+                <h3 className="font-semibold text-[#1f2933]">
                   {category.name}
                 </h3>
-                <p className="mt-1 text-sm text-[#806b5b]">
+                <p className="mt-1 text-sm text-[#4b5563]">
                   {count} 个菜品，排序 {category.sortOrder}
                 </p>
               </div>
               <button
-                className="flex items-center gap-1 text-sm font-semibold text-[#2f7a4f]"
+                className="flex items-center gap-1 text-sm font-semibold text-[#41b248]"
                 type="button"
               >
                 编辑
@@ -535,31 +535,38 @@ export function App() {
   ).length;
 
   return (
-    <main className="min-h-screen bg-[#f8f0e3] text-[#2f241b]">
-      <div className="mx-auto min-h-screen max-w-[430px] bg-[#f8f0e3] pb-10 shadow-[0_0_0_1px_rgba(100,73,48,0.06)]">
+    <main className="min-h-screen bg-[#eef0f3] text-[#1f2933]">
+      <div className="mx-auto min-h-screen max-w-[430px] bg-[#f5f6f8] pb-10 shadow-[0_0_0_1px_rgba(20,30,45,0.06)]">
         <header className="px-4 pt-5 pb-4">
-          <section className="overflow-hidden rounded-[28px] bg-[#7f5539] p-5 text-white shadow-[0_20px_45px_rgba(127,85,57,0.24)]">
+          <section className="overflow-hidden rounded-xl bg-white p-5 shadow-[0_6px_16px_rgba(20,30,45,0.06)] ring-1 ring-[#edf0f3]">
             <div className="flex items-start justify-between gap-4">
               <div>
-                <p className="text-xs font-medium text-[#f7dfc7]">安心家厨</p>
-                <h1 className="mt-2 text-2xl font-semibold">店主工作台</h1>
-                <p className="mt-2 text-sm leading-6 text-[#fff7ed]">
+                <p className="flex items-center gap-2 text-xs font-medium text-[#41b248]">
+                  <span className="h-4 w-1 rounded-full bg-[#66c56c]" />
+                  安心家厨
+                </p>
+                <h1 className="mt-2 text-2xl font-semibold text-[#1f2933]">
+                  店主工作台
+                </h1>
+                <p className="mt-2 text-sm leading-6 text-[#4b5563]">
                   今日晚餐备餐中，先处理订单与配送清单。
                 </p>
               </div>
-              <Button className="h-11 min-h-11 w-11 rounded-2xl bg-white/16 p-0 text-white hover:bg-white/24">
+              <Button className="h-11 min-h-11 w-11 rounded-lg bg-[#e3f9e4] p-0 text-[#41b248] hover:bg-[#d8f4da]">
                 <Search size={20} />
               </Button>
             </div>
-            <div className="mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-white/12 p-2">
+            <div className="mt-5 grid grid-cols-3 gap-2 rounded-lg bg-[#f5f6f8] p-2">
               {[
                 ['订单', `${orders.length}`],
                 ['销售额', formatMoney(todayRevenue)],
                 ['低库存', `${lowStockCount}`],
               ].map(([label, value]) => (
                 <div className="text-center" key={label}>
-                  <strong className="block text-base">{value}</strong>
-                  <span className="mt-0.5 block text-[11px] text-[#f7dfc7]">
+                  <strong className="block text-base text-[#1f2933]">
+                    {value}
+                  </strong>
+                  <span className="mt-0.5 block text-[11px] text-[#7c858f]">
                     {label}
                   </span>
                 </div>
@@ -571,10 +578,12 @@ export function App() {
         <section className="px-4">
           <div className="mb-3 flex items-center justify-between">
             <div>
-              <p className="text-xs font-medium text-[#6f8f4d]">功能入口</p>
-              <h2 className="mt-1 text-xl font-semibold">经营管理</h2>
+              <p className="text-xs font-medium text-[#41b248]">功能入口</p>
+              <h2 className="mt-1 text-xl font-semibold text-[#1f2933]">
+                经营管理
+              </h2>
             </div>
-            <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-[#806b5b] ring-1 ring-[#eadfce]">
+            <span className="rounded-full bg-white px-3 py-1 text-xs font-medium text-[#7c858f] ring-1 ring-[#edf0f3]">
               2026-06-09
             </span>
           </div>
@@ -588,8 +597,8 @@ export function App() {
                   className={[
                     'min-h-[94px] rounded-[22px] p-2 text-left ring-1 transition',
                     isActive
-                      ? 'bg-[#2f7a4f] text-white shadow-[0_12px_26px_rgba(47,122,79,0.2)] ring-[#2f7a4f]'
-                      : 'bg-white text-[#5f432d] ring-[#eadfce]',
+                      ? 'bg-[#66c56c] text-white shadow-[0_10px_20px_rgba(102,197,108,0.2)] ring-[#66c56c]'
+                      : 'bg-white text-[#4b5563] ring-[#edf0f3]',
                   ].join(' ')}
                   key={entry.id}
                   onClick={() => setActiveSection(entry.id)}
@@ -598,7 +607,7 @@ export function App() {
                   <span
                     className={[
                       'mb-2 flex h-9 w-9 items-center justify-center rounded-2xl',
-                      isActive ? 'bg-white/16' : 'bg-[#fff4e2]',
+                      isActive ? 'bg-white/18' : 'bg-[#fff8eb] text-[#ff9800]',
                     ].join(' ')}
                   >
                     <Icon size={18} />
@@ -609,7 +618,7 @@ export function App() {
                   <span
                     className={[
                       'mt-1 block text-[11px] leading-4',
-                      isActive ? 'text-[#d8efcc]' : 'text-[#9b826b]',
+                      isActive ? 'text-white/86' : 'text-[#7c858f]',
                     ].join(' ')}
                   >
                     {entry.detail}
